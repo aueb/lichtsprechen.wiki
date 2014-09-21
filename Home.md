@@ -1,4 +1,4 @@
 Welcome to the lichtsprechen wiki!
-* Linkliste
-* Beispiele aus der literatur
+* [Linkliste](https://github.com/aueb/lichtsprechen/wiki/Linkliste)
+* Beispiele aus der Literatur
 * Beispielprojekte
