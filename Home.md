@@ -1,4 +1,4 @@
 Welcome to the lichtsprechen wiki!
-Linkliste
-Beispiele aus der literatur
-Beispielprojekte
+* Linkliste
+* Beispiele aus der literatur
+* Beispielprojekte
