@@ -5,3 +5,5 @@
 * >
 * Makezine
 * CQDL
+* Hobbythek-Buch 1 von 1977 Hobbyphon
+* Urania Das neue Universum Band 83, 1966, S.334ff Das Lichtsrahl Telefon Infraphon TMC166
