@@ -1,3 +1,14 @@
+* http://en.wikipedia.org/wiki/Free-space_optical_communication
+* http://en.wikipedia.org/wiki/RONJA
+* http://de.wikipedia.org/wiki/Photophon
+* http://de.wikipedia.org/wiki/Optischer_Richtfunk
 
+***
+
+* http://www.lichtsprechen.de/lichtsprechen.pdf
 * http://www.darc.de/uploads/media/p26_vortraege_Lichtfunk_15.pdf
 * http://elib.dlr.de/49621/1/2006_SPIE_STROPEX_Horwath_Reprint.pdf
+
+
+
+
