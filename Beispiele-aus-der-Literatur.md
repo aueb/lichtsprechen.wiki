@@ -4,7 +4,7 @@
 * >
 * >
 * Makezine
-* TV-Amateur Heft 107 von 1997 "TV via Laser"
+* TV-Amateur Heft 107 von 1997 "TV via Laser", S.4 von DG4ACC , http://www.agaf.de/tva107.html
 * CQDL
 * Hobbythek-Buch 1 von 1977 Hobbyphon
 * Urania Das neue Universum Band 83, 1966, S.334ff Das Lichtsrahl Telefon Infraphon TMC166
