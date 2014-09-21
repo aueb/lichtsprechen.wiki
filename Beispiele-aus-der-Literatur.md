@@ -8,3 +8,6 @@
 * CQDL
 * Hobbythek-Buch 1 von 1977 Hobbyphon
 * Urania Das neue Universum Band 83, 1966, S.334ff Das Lichtsrahl Telefon Infraphon TMC166
+
+***
+eine schöne Quelle ist die Datenbank für Amateurfunkliteratur unter http://home.arcor.de/huschmidt/zeitschr/index.html
