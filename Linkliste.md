@@ -9,6 +9,13 @@
 * http://www.darc.de/uploads/media/p26_vortraege_Lichtfunk_15.pdf
 * http://elib.dlr.de/49621/1/2006_SPIE_STROPEX_Horwath_Reprint.pdf
 * http://dj1wf.darc.de/Laser/
+* http://www.arrl.org/laser-communications
+* http://www.darc.de/distrikte/a/27/publikationen-laser-weltrekord/
+* http://www.darc.de/distrikte/a/27/publikationen-1998-2010/
+* http://www.ac6v.com/opmodes.htm#LA
+* http://www.agaf.de/Laser-ATV_405nm.txt
+
+
 
 
 
