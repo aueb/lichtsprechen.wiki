@@ -14,7 +14,10 @@
 * http://www.darc.de/distrikte/a/27/publikationen-1998-2010/
 * http://www.ac6v.com/opmodes.htm#LA
 * http://www.agaf.de/Laser-ATV_405nm.txt
-* Downloads: Adventures at 300-700 THz (Optical) http://www.w7tbc.org/downloads.php?do=file&id=88
+* Adventures at 300-700 THz (Optical) http://www.w7tbc.org/downloads.php?do=file&id=88
+* http://www.kolumbus.fi/michael.fletcher/lasers.htm
+* http://www.k3pgp.org/Notebook/Lasersam/lasercon.htm
+
 
 
 
