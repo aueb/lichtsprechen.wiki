@@ -4,13 +4,12 @@
 * http://de.wikipedia.org/wiki/Photophon
 * http://de.wikipedia.org/wiki/Optischer_Richtfunk
 * http://www.arrl.org/laser-communications
-* http://dj1wf.darc.de/Laser/
-* Terahertz Forum http://terahertz.darc-ov-minden-n12.net/forum/
+* Terahertz Forum (Betreiber: Horst Biernath / DK3BM) http://terahertz.darc-ov-minden-n12.net/forum/
 
 ***
 
 2. Sprache / Fonie
-* http://www.lichtsprechen.de/lichtsprechen.pdf
+* http://www.lichtsprechen.de/lichtsprechen.pdf (Zusammenfassung von Peter Greil / DL7UHU)
 * http://www.darc.de/uploads/media/p26_vortraege_Lichtfunk_15.pdf
 * http://elib.dlr.de/49621/1/2006_SPIE_STROPEX_Horwath_Reprint.pdf
 * http://www.darc.de/distrikte/a/27/publikationen-laser-weltrekord/
@@ -23,6 +22,7 @@
 ***
 
 3. ATV
+* http://dj1wf.darc.de/Laser/
 * http://www.agaf.de/Laser-ATV_405nm.txt
 
 
@@ -33,7 +33,7 @@
 * Projekt Ronja (CZ)
 > http://ronja.twibright.com/about.php
 > http://en.wikipedia.org/wiki/RONJA
-
+> http://hackaday.com/2005/06/13/ronja-optical-data-link/
 
 
 
