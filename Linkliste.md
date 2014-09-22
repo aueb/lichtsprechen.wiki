@@ -11,7 +11,7 @@
 
 2. Sprache / Fonie
 * http://www.lichtsprechen.de/lichtsprechen.pdf (Zusammenfassung von Peter Greil / DL7UHU)
-* http://www.darc.de/uploads/media/p26_vortraege_Lichtfunk_15.pdf
+* http://www.darc.de/uploads/media/p26_vortraege_Lichtfunk_15.pdf (Aktivitäten von Jo Becker - DL8IL und Klaus Lutsch - DL8SER im DARC/P26 - OV Böblingen)
 * http://elib.dlr.de/49621/1/2006_SPIE_STROPEX_Horwath_Reprint.pdf
 * http://www.darc.de/distrikte/a/27/publikationen-laser-weltrekord/
 * http://www.darc.de/distrikte/a/27/publikationen-1998-2010/
