@@ -4,6 +4,7 @@
 * http://de.wikipedia.org/wiki/Photophon
 * http://de.wikipedia.org/wiki/Optischer_Richtfunk
 * http://www.arrl.org/laser-communications
+* http://www.modulatedlight.org/
 * Terahertz Forum (Betreiber: Horst Biernath / DK3BM) http://terahertz.darc-ov-minden-n12.net/forum/
 
 ***
@@ -34,6 +35,7 @@
 > http://ronja.twibright.com/about.php
 > http://en.wikipedia.org/wiki/RONJA
 > http://hackaday.com/2005/06/13/ronja-optical-data-link/
+> https://archive.org/details/Ronja_WSFII_London (Talk at WSFII in London)
 
 
 
