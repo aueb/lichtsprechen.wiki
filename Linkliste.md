@@ -1,4 +1,4 @@
-1. Allgemein
+## Allgemein
 
 * http://en.wikipedia.org/wiki/Free-space_optical_communication
 * http://de.wikipedia.org/wiki/Photophon
@@ -9,7 +9,7 @@
 
 ***
 
-2. Sprache / Fonie
+## Sprache / Fonie
 * http://www.lichtsprechen.de/lichtsprechen.pdf (Zusammenfassung von Peter Greil / DL7UHU)
 * http://www.darc.de/uploads/media/p26_vortraege_Lichtfunk_15.pdf (Aktivitäten von Jo Becker - DL8IL und Klaus Lutsch - DL8SER im DARC/P26 - OV Böblingen)
 * http://elib.dlr.de/49621/1/2006_SPIE_STROPEX_Horwath_Reprint.pdf
@@ -22,14 +22,14 @@
 
 ***
 
-3. ATV
+## ATV
 * http://dj1wf.darc.de/Laser/
 * http://www.agaf.de/Laser-ATV_405nm.txt
 
 
 ***
 
-4. Datenübertragung
+## Datenübertragung
 
 * Projekt Ronja (CZ)
 > http://ronja.twibright.com/about.php
