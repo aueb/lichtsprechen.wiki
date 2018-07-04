@@ -32,10 +32,10 @@
 ## Datenübertragung
 
 * Projekt Ronja (CZ)
-> http://ronja.twibright.com/about.php
-> http://en.wikipedia.org/wiki/RONJA
-> http://hackaday.com/2005/06/13/ronja-optical-data-link/
-> https://archive.org/details/Ronja_WSFII_London (Talk at WSFII in London)
+  * http://ronja.twibright.com/about.php
+  * http://en.wikipedia.org/wiki/RONJA
+  * http://hackaday.com/2005/06/13/ronja-optical-data-link/
+  * https://archive.org/details/Ronja_WSFII_London (Talk at WSFII in London)
 
 
 
