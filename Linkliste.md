@@ -36,6 +36,7 @@
   * http://en.wikipedia.org/wiki/RONJA
   * http://hackaday.com/2005/06/13/ronja-optical-data-link/
   * https://archive.org/details/Ronja_WSFII_London (Talk at WSFII in London)
+  * http://wiki.muc.ccc.de/lichtbruecke
 
 
 
