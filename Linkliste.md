@@ -19,6 +19,8 @@
 * Adventures at 300-700 THz (Optical) http://www.w7tbc.org/downloads.php?do=file&id=88
 * http://www.kolumbus.fi/michael.fletcher/lasers.htm
 * http://www.k3pgp.org/Notebook/Lasersam/lasercon.htm
+* http://www.noding.com/la8ak/44a.htm
+* 
 
 ***
 
