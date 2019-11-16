@@ -20,7 +20,8 @@
 * http://www.kolumbus.fi/michael.fletcher/lasers.htm
 * http://www.k3pgp.org/Notebook/Lasersam/lasercon.htm
 * http://www.noding.com/la8ak/44a.htm
-* 
+* http://www.kendelbacher-ms.de/einfuehrung.html
+  * siehe auch Artikel in CQDL 05/2016
 
 ***
 
